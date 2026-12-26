@@ -318,6 +318,18 @@
             margin-top: 16px
         }
 
+        @media(max-width:640px) {
+            .ev-photos, .job-trio, .tv-photos {
+                grid-auto-flow: row;
+                grid-auto-columns: auto;
+                grid-template-columns: 1fr
+            }
+
+            .shot {
+                aspect-ratio: 16/10
+            }
+        }
+
         .audio-list {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -702,11 +714,11 @@
         <div class="spot" id="spot" aria-hidden="true"></div>
         <!-- Put your 3 background photos in src -->
         <div class="hero-bg" aria-hidden="false">
-            <div class="bg-slot"> <img src="https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/bg1.JPG" alt="">
+            <div class="bg-slot"> <img src="https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/bg1.webp" alt="">
             </div>
-            <div class="bg-slot"> <img src="https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/bg3.JPG" alt="">
+            <div class="bg-slot"> <img src="https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/bg3.webp" alt="">
             </div>
-            <div class="bg-slot"> <img src="https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/bg2.JPG" alt="">
+            <div class="bg-slot"> <img src="https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/bg2.webp" alt="">
             </div>
         </div>
         <div class="w hero">
@@ -714,7 +726,6 @@
                 <h1 class="hero-gold">MC THANH VY</h1>
                 <h2 class="hero-gold hero-tagline">Duyên dáng - Năng lượng - Nhạy bén</h2>
                 <p>MC Thanh Vy thân chào quý đối tác, khách hàng! Với kinh nghiệm là quán quân cuộc thi phát thanh, CTV với kênh truyền hình HTV5 cùng vốn kinh nghiệm dẫn dắt nhiều thể loại sự kiện như: chính luận, workshop, cuộc thi, đại nhạc hội, khai trương, year end party,.... MC Thanh Vy rất hân hạnh được làm việc với các quý đối tác, khách hàng!</p>
-                <!-- <a class="btn" href="#contact">Liên hệ</a> -->
             </div>
         </div>
     </header>
@@ -821,82 +832,82 @@
         const E = {
         "Âm nhạc": {
             events: [
-                { title: "Cuộc thi Giọng hát trẻ Toàn quốc 2026", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice.webp'] },
-                { title: "DYM x Panasonic R&D - Chương trình Mental Health: Giảm căng thẳng, lo âu", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana3.jpg'] },
-                { title: "Chương trình: Tọa đàm trực tuyến tuyên truyền Nghị quyết Đại hội Đoàn toàn quốc lần thứ XIII", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/toadam1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/toadam2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/toadam3.jpg'] },
-                { title: "THANKS PARTY MAESTRO OF BEAUTY - BẬC THẦY CỦA BIẾN HOÁ", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro22.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro11.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro3.jpg'] },
-                { title: "Chương trình: Phòng ngừa tội phạm lừa đảo trên không gian mạng qua hệ thống ngân hàng", photos: ['', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/anm.jpg', ''] },
-                { title: "FESTIVAL PIANO TALENT TOÀN QUỐC 2026", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/piano1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/piano.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/piano2.webp'] },
-                { title: "Khai trương chi nhánh thương hiệu Ah Ma Handmade", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/ahama/pic1.webp','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/ahama/pic2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/ahama/pic3.webp']},
-                { title: "The M.A.X Workshop by MAGISTER MAKEUP ACADEMY", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/max/pic1.webp','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/max/pic2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/max/pic3.webp']}
+                { title: "Cuộc thi Giọng hát trẻ Toàn quốc 2026", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/youthvoice3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/youthvoice1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/youthvoice.webp'] },
+                { title: "DYM x Panasonic R&D - Chương trình Mental Health: Giảm căng thẳng, lo âu", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/pana1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/pana2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/pana3.jpg'] },
+                { title: "Chương trình: Tọa đàm trực tuyến tuyên truyền Nghị quyết Đại hội Đoàn toàn quốc lần thứ XIII", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/toadam1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/toadam2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/toadam3.jpg'] },
+                { title: "THANKS PARTY MAESTRO OF BEAUTY - BẬC THẦY CỦA BIẾN HOÁ", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/maestro22.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/maestro11.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/maestro3.webp'] },
+                { title: "Chương trình: Phòng ngừa tội phạm lừa đảo trên không gian mạng qua hệ thống ngân hàng", photos: ['', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/anm.jpg', ''] },
+                { title: "FESTIVAL PIANO TALENT TOÀN QUỐC 2026", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/piano1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/piano.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/piano2.webp'] },
+                { title: "Khai trương chi nhánh thương hiệu Ah Ma Handmade", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/ahama/pic1.webp','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/ahama/pic2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/ahama/pic3.webp']},
+                { title: "The M.A.X Workshop by MAGISTER MAKEUP ACADEMY", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/max/pic1.webp','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/max/pic2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/max/pic3.webp']}
             ]
         },
         "Chính luận": {
             events: [
-                { title: "Đại nhạc hội chào đón tân sinh viên Khai Niên", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia3.jpg'] },
-                { title: "Đại nhạc hội chào tân sinh viên Trường Đại học Y tế Công cộng", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte1.jpg'] },
-                { title: "Đại nhạc hội chào đón tân sinh viên FPS", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen_replace2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen_replace1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen2.jpg'] },
-                { title: "ĐÊM NHẠC TREESOUND - TREEBEE LÀNG HOA", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beetree1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beetree2.jpg', ''] }
+                { title: "Đại nhạc hội chào đón tân sinh viên Khai Niên", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/wanderia2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/wanderia1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/wanderia3.jpg'] },
+                { title: "Đại nhạc hội chào tân sinh viên Trường Đại học Y tế Công cộng", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/yte3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/yte2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/yte1.jpg'] },
+                { title: "Đại nhạc hội chào đón tân sinh viên FPS", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/sen_replace2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/sen_replace1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/sen2.jpg'] },
+                { title: "ĐÊM NHẠC TREESOUND - TREEBEE LÀNG HOA", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/beetree1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/beetree2.jpg', ''] }
             ]
         },
         "Workshop": {
             events: [
-                { title: "WORKSHOP “CHẤP NHIÊN - KHAI PHÓNG THANH ÂM” - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law3.jpg'] },
-                { title: "Ngày hội tư vấn tuyển sinh - S.O.K", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok2.jpg'] }
+                { title: "WORKSHOP “CHẤP NHIÊN - KHAI PHÓNG THANH ÂM” - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/law1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/law2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/law3.jpg'] },
+                { title: "Ngày hội tư vấn tuyển sinh - S.O.K", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/sok1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/sok3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/sok2.jpg'] }
             ]
         },
         "Cuộc thi": {
             events: [
-                { title: "Chung kết cuộc thi VOICE OUT LOUD - Liên Chi Đoàn Khoa Ngoại Ngữ Pháp Lý - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol3.jpg'] },
-                { title: "Chung khảo casting - AJC Film Labs Project", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/filmjabs1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/film.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/filmjabs3.jpg'] },
-                { title: "Phần thi Người đẹp Báo chí - Press Beauty 2025", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beauty2.webp' ,'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beautypress1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beauty1.webp'] }
+                { title: "Chung kết cuộc thi VOICE OUT LOUD - Liên Chi Đoàn Khoa Ngoại Ngữ Pháp Lý - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/law1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/vol1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/vol3.jpg'] },
+                { title: "Chung khảo casting - AJC Film Labs Project", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/filmjabs1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/film.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/filmjabs3.jpg'] },
+                { title: "Phần thi Người đẹp Báo chí - Press Beauty 2025", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/beauty2.webp' ,'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/beautypress1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/beauty1.webp'] }
             ]
         }
     };
     const TV = {
         "Bản tin": {
             events: [
-                { title: "MC-BTV Kênh truyền hình HTV5 Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic3.jpg','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/stt3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/stt_single2.jpg', 
-                                                                            'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/bncd1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/bncd_single1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/trainghiem/pic3.jpg'
+                { title: "MC-BTV Kênh truyền hình HTV5 Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/bantin/pic3.jpg','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/stt3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/stt_single2.jpg', 
+                                                                            'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/bncd1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/bncd_single1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/trainghiem/pic3.jpg'
                  ] },
-                //{ title: "MC-BTV Bản tin An Viên 24h - Kênh truyền hình HTV5 Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic3.jpg'] }
+                //{ title: "MC-BTV Bản tin An Viên 24h - Kênh truyền hình HTV5 Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/bantin/pic1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/bantin/pic2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/bantin/pic3.jpg'] }
             ]
         },
         "Talkshow": {
             events: [
-                //{ title: "Chuỗi talkshow truyền hình Chương trình Văn hoá Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/stt3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/stt_single2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/stt2.jpg'] },
-                //{ title: "Chuỗi talkshow truyền hình Bước ngoặt cuộc đời", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/bncd1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/bncd_single1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/talkshow/bncd3.jpg'] }
+                //{ title: "Chuỗi talkshow truyền hình Chương trình Văn hoá Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/stt3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/stt_single2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/stt2.jpg'] },
+                //{ title: "Chuỗi talkshow truyền hình Bước ngoặt cuộc đời", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/bncd1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/bncd_single1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/talkshow/bncd3.jpg'] }
             ]
         },
         "Trải nghiệm": {
             events: [
                 //{ title: "Phóng sự: “Sắc đỏ Tổ quốc trong tim thế hệ trẻ”", desc: "Ghi hình thực tế, truyền tải tinh thần yêu nước và góc nhìn của thế hệ trẻ.", photos: ['', '', ''] },
                 //{ title: "Phóng sự: “Hà Nội - Mùa hoa tháng ba”", desc: "Khắc họa nét đẹp văn hóa và sắc hoa đặc trưng của Thủ đô qua từng khung hình.", photos: ['', '', ''] },
-                //{ title: "Phóng sự trải nghiệm Chương trình Văn hoá Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/trainghiem/pic1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/trainghiem/pic2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/trainghiem/pic3.jpg'] }
+                //{ title: "Phóng sự trải nghiệm Chương trình Văn hoá Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/trainghiem/pic1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/trainghiem/pic2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/tv/trainghiem/pic3.jpg'] }
             ]
         }
         };
         const EXP_PHOTOS = {
-            "VJ": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vj1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vj2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vj3.jpg'],
-            "Giảng dạy MC Nhí": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mcnhi/z8300618958485_0cf3ac7d3eed536460358f90c25570cd.jpg','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mcnhi/z8300618902879_cd596861971c8e637914adede6d30870.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mcnhi/z8300618989588_e957515d6cdd088604bbcaa9b4ab66ec.jpg'],
-            "Mentor cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/IMG8768.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/NUU00176.jpeg', ''],
-            "Quán quân cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/winner1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/winner2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/winner3.webp']
+            "VJ": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/vj1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/vj2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/vj3.jpg'],
+            "Giảng dạy MC Nhí": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/mcnhi/z8300618958485_0cf3ac7d3eed536460358f90c25570cd.jpg','https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/mcnhi/z8300618902879_cd596861971c8e637914adede6d30870.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/mcnhi/z8300618989588_e957515d6cdd088604bbcaa9b4ab66ec.jpg'],
+            "Mentor cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/mentor/IMG8768.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/mentor/NUU00176.jpeg', ''],
+            "Quán quân cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/winner/winner1.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/winner/winner2.webp', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/other/winner/winner3.JPG']
         };
         const VOICE_SAMPLES = [
-            { title: "Cover TCV 1", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/audio/test.wav" },
-            { title: "Cover TCV 2", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/audio/tvc2.mp3" },
-            { title: "Lồng tiếng", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/audio/longtieng1.mp3" },
-            { title: "Voice quảng bá du lịch", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/audio/dulich.mp3"}
+            { title: "Cover TCV 1", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/audio/test.wav" },
+            { title: "Cover TCV 2", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/audio/tvc2.mp3" },
+            { title: "Lồng tiếng", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/audio/longtieng1.mp3" },
+            { title: "Voice quảng bá du lịch", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/audio/dulich.mp3"}
         ];
         const PARTNERS = [
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/ajc.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/stv.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/pana.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/HTV5_Bchannel.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/vanlang.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/filmciti.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/pressbeau.jpg'},
-            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/logo/garena.jpg'}
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/ajc.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/stv.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/pana.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/HTV5_Bchannel.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/vanlang.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/filmciti.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/pressbeau.jpg'},
+            {logo: 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@v1/logo/garena.jpg'}
         ];
         const $ = id => document.getElementById(id);
         function chips(box, names, pick, toggleable) {
